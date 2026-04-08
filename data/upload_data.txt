@@ -1,0 +1,2 @@
+Toto je ukážkový súbor pre upload z Rust klienta.
+Obsahuje testovacie dáta podľa zadania.
